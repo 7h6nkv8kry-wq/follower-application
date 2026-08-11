@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply to Be a Follower</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f5eee5;
+    color: #3f342d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+  }
+  .card {
+    width: 100%;
+    max-width: 560px;
+    background: #fffaf4;
+    border: 1px solid #ddcdbd;
+    border-radius: 28px;
+    padding: 30px;
+    box-shadow: 0 18px 45px rgba(80,55,35,.12);
+  }
+  .portal-head {
+    border-bottom: 1px solid #d8c6b5;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+  }
+  .official {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    font:10px Arial,sans-serif;
+    letter-spacing:1.3px;
+    text-transform:uppercase;
+    color:#7d6a5b;
+  }
+  .seal {
+    width:42px;
+    height:42px;
+    border:1px solid #a98d76;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:19px;
+    flex:0 0 auto;
+  }
+  .case {
+    font:10px "Courier New",monospace;
+    color:#8a7769;
+    margin-top:9px;
+  }
+  .tiny {
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font: 11px Arial, sans-serif;
+    color: #8d7766;
+  }
+  h1 {
+    text-align: center;
+    font-size: 34px;
+    margin: 10px 0 8px;
+    font-weight: 500;
+  }
+  .sub {
+    text-align: center;
+    color: #766459;
+    line-height: 1.5;
+    margin-bottom: 24px;
+  }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 8px;
+    margin: 20px 0 28px;
+  }
+  .stat {
+    text-align: center;
+    background: #f1e7dc;
+    border-radius: 16px;
+    padding: 13px 5px;
+  }
+  .stat b { display:block; font-size:18px; }
+  .stat span { font:10px Arial,sans-serif; color:#806e60; text-transform:uppercase; }
+  .notice {
+    background:#eadbc9;
+    border-radius:18px;
+    padding:16px;
+    font-size:14px;
+    line-height:1.5;
+    margin-bottom:22px;
+  }
+  label {
+    display:block;
+    margin:17px 0 7px;
+    font-size:14px;
+    font-weight:bold;
+  }
+  input, textarea, select {
+    width:100%;
+    border:1px solid #d8c6b5;
+    background:#fffdf9;
+    border-radius:13px;
+    padding:13px 14px;
+    font:14px Arial,sans-serif;
+    color:#3f342d;
+    outline:none;
+  }
+  input:focus, textarea:focus, select:focus { border-color:#a98d76; }
+  textarea { min-height:90px; resize:vertical; }
+  button {
+    width:100%;
+    margin-top:23px;
+    border:0;
+    border-radius:15px;
+    padding:15px;
+    background:#4c3b31;
+    color:white;
+    font:bold 14px Arial,sans-serif;
+    cursor:pointer;
+  }
+  button:hover { transform:translateY(-1px); }
+  .fine {
+    text-align:center;
+    font:10px Arial,sans-serif;
+    color:#978578;
+    margin-top:14px;
+  }
+  .result {
+    display:none;
+    text-align:center;
+    padding:22px 5px 5px;
+  }
+  .stamp {
+    font-size:48px;
+    margin-bottom:8px;
+  }
+  .result h2 { font-size:27px; margin:5px 0 10px; font-weight:500; }
+  .result p { line-height:1.6; color:#766459; }
+  .back {
+    background:#eadbc9;
+    color:#4c3b31;
+    margin-top:15px;
+  }
+</style>
+</head>
+<body>
+<main class="card">
+  <section id="formView">
+    <div class="portal-head">
+      <div class="official">
+        <span>Private Life Administration</span>
+        <span class="seal">♡</span>
+      </div>
+      <div class="case">FORM 0F-600/0F — CLASSIFIED GUEST LIST APPLICATION</div>
+    </div>
+    <div class="tiny">Official Follower Admissions Portal</div>
+    <h1>Apply to Be a Follower</h1>
+    <p class="sub">Restricted access portal for individuals seeking admission to a very small and unnecessarily selective circle.</p>
+
+    <div class="stats">
+      <div class="stat"><b>600+</b><span>Posts</span></div>
+      <div class="stat"><b>0</b><span>Followers</span></div>
+      <div class="stat"><b>0</b><span>Following</span></div>
+    </div>
+
+    <div class="notice">
+      <b>📋 OFFICIAL GUEST LIST POLICY</b><br>
+      This is not an open-door policy. Applications are reviewed based on
+      relationship, intentions, curiosity, and overall suspiciousness.
+      Please do not apply with unrealistic expectations. 😭
+    </div>
+
+    <form id="application" action="https://formsubmit.co/fathimaabbas2535@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Follower Application 👀">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="">
+      <div class="tiny" style="text-align:left;margin-top:4px;">SECTION A — APPLICANT IDENTIFICATION</div>
+      <label>1. Your name</label>
+      <input name="Applicant name" required placeholder="Your government-approved name, please.">
+
+      <label>2. What should I call you?</label>
+      <input name="What should I call you" required placeholder="Nickname, preferred name, or something unnecessarily mysterious?">
+
+      <label>3. What exactly are we?</label>
+      <select name="Relationship" required>
+        <option value="">Select your relationship</option>
+        <option>Close friend</option>
+        <option>Friend</option>
+        <option>Classmate</option>
+        <option>Acquaintance</option>
+        <option>Mutual friend</option>
+        <option>We have spoken approximately 3 times</option>
+        <option>We have never spoken. I am taking a risk.</option>
+        <option>Honestly, I'm not sure either.</option>
+      </select>
+
+      <div class="tiny" style="text-align:left;margin-top:26px;">SECTION B — RELATIONSHIP VERIFICATION</div>
+      <label>4. How do you know me?</label>
+      <textarea name="How do you know me" required placeholder="Explain the origin story. Please avoid vague answers like 'we just know each other.'"></textarea>
+
+      <div class="tiny" style="text-align:left;margin-top:26px;">SECTION C — MOTIVE &amp; INTENT</div>
+      <label>5. Why do you want to follow me?</label>
+      <textarea name="Why do you want to follow me" required placeholder="The obvious answer is not always the honest answer. Think carefully."></textarea>
+
+      <label>6. What exactly made you curious about me?</label>
+      <textarea name="What made you curious" required placeholder="My posts? My silence? Mutuals? Your detective instincts? Something else? 👀"></textarea>
+
+      <label>7. Be honest: do you actually think I'll accept your request?</label>
+      <select name="Do you think I will accept" required>
+        <option value="">Choose your level of delusion</option>
+        <option>Yes, obviously. I am very confident.</option>
+        <option>Maybe. I have a reasonable chance.</option>
+        <option>Probably not, but let me embarrass myself anyway.</option>
+        <option>No. I'm here for the plot.</option>
+        <option>I have no idea what I'm doing.</option>
+      </select>
+
+      <label>8. What are your intentions?</label>
+      <textarea name="Intentions" required placeholder="State your intentions clearly. The committee has seen enough suspicious behaviour."></textarea>
+
+      <div class="tiny" style="text-align:left;margin-top:26px;">SECTION D — EXPECTATIONS &amp; FINAL REVIEW</div>
+      <label>9. What do you expect after I accept?</label>
+      <textarea name="What do you expect after acceptance" required placeholder="Don't say 'nothing.' We both know you filled this application for a reason."></textarea>
+
+      <label>10. Final statement to the reviewing committee</label>
+      <textarea name="Final statement" required placeholder="Your last chance to defend your application. Impress us. Or don't."></textarea>
+
+      <button type="submit">SUBMIT &amp; OWN YOUR REJECTION ♡</button>
+      <div class="fine">Submitting does not mean you will be accepted. It only means you have officially exposed your intentions.</div>
+    </form>
+  </section>
+
+  <section class="result" id="result">
+    <div class="stamp">✓</div>
+    <div class="tiny">OFFICIAL RECEIPT</div>
+    <h2>Application Received.</h2>
+    <p>
+      Your application has been forwarded to the extremely strict
+      Department of Personal Peace.
+      <br><br>
+      Current status: <b>UNDER REVIEW</b>.<br>
+      Estimated decision time: somewhere between tomorrow and never. 😭
+      <br><br>
+      <span style="font:10px 'Courier New',monospace;">DOCUMENT STATUS: RECEIVED • REVIEW PENDING • ACCESS NOT GUARANTEED</span>
+    </p>
+    <button class="back" onclick="location.reload()">Submit Another Application</button>
+  </section>
+</main>
+
+<script>
+document.getElementById("application").addEventListener("submit", function() {
+  const button = this.querySelector("button[type='submit']");
+  button.disabled = true;
+  button.textContent = "SUBMITTING... ♡";
+});
+</script>
+</body>
+</html>
